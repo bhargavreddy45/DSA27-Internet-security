@@ -1,0 +1,6 @@
+﻿HR-Server: PASS
+Dev-Server: FAIL
+ - Password shorter than 12 characters
+ - MFA is not enabled
+ - Password older than 90 days
+ - Disallowed protocols: http, telnet

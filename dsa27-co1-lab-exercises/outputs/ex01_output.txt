@@ -1,0 +1,5 @@
+﻿Confidentiality (alice) : ACCESS GRANTED
+Confidentiality (mallory): ACCESS DENIED
+Integrity (original)      : True
+Integrity (tampered)      : False
+Availability              : 99.9 %

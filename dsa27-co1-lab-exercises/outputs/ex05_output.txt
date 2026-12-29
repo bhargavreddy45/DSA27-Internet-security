@@ -1,0 +1,7 @@
+﻿report.pdf         OK
+invoice.pdf.exe    SUSPICIOUS -> executable/script extension; double extension (disguised document)
+notes.txt          OK
+setup.bat          SUSPICIOUS -> executable/script extension
+photo.jpg          OK
+resume.doc.scr     SUSPICIOUS -> executable/script extension; double extension (disguised document)
+update.ps1         SUSPICIOUS -> executable/script extension

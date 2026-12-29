@@ -1,0 +1,10 @@
+﻿From: support@mybank-secure.com
+Score: 4  Verdict: Likely phishing
+ - Look-alike sender domain: mybank-secure.com
+ - Urgent or threatening language
+ - Link uses a raw IP address
+ - Asks for credentials
+
+From: statements@mybank.com
+Score: 0  Verdict: Probably safe
+

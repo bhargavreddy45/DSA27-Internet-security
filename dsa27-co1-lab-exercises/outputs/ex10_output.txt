@@ -1,0 +1,10 @@
+﻿Threat: Ransomware
+  Preventive : Patching and application allow-listing
+  Detective  : Endpoint detection and response (EDR)
+  Corrective : Restore from offline backups
+Threat: Phishing
+  Preventive : E-mail filtering and user training
+  Detective  : Report-phishing button and mail log review
+  Corrective : Reset credentials and revoke sessions
+Threat: Zero-day exploit
+  No controls on file; perform manual analysis

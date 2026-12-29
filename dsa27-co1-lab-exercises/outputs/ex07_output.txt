@@ -1,0 +1,2 @@
+﻿No protection          overall availability:  73.14%  during attack:  18.18%
+Rate limit 30 req/s    overall availability: 100.00%  during attack: 100.00%

@@ -1,0 +1,9 @@
+﻿Asset               Value   Threat              Vulnerability
+----------------------------------------------------------------------
+Customer database   High    SQL injection       Unvalidated user input
+Web server          High    DDoS attack         No rate limiting
+Employee laptop     Medium  Malware infection   Outdated operating system
+Backup tapes        Medium  Physical theft      Unlocked storage room
+Wi-Fi network       Low     Eavesdropping       Weak WEP encryption
+
+High-value assets to protect first: Customer database, Web server

@@ -1,0 +1,22 @@
+﻿Q1. What does MFA stand for?
+  0. Multi-Factor Authentication
+  1. Main File Access
+  2. Managed Firewall App
+  3. Multiple Folder Archive
+  Answer given: 1 -> Wrong (correct = 0)
+
+Q2. What should you do with an unexpected e-mail attachment?
+  0. Open it
+  1. Forward it to friends
+  2. Report it and do not open it
+  3. Reply to the sender
+  Answer given: 2 -> Correct
+
+Q3. Which protocol encrypts web traffic?
+  0. HTTP
+  1. FTP
+  2. Telnet
+  3. HTTPS
+  Answer given: 0 -> Wrong (correct = 3)
+
+Score: 1/3 (33%)

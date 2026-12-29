@@ -1,0 +1,5 @@
+﻿Risk                    L  I  Score  Level
+Ransomware              3  5     15  High
+Phishing attack         4  3     12  Medium
+Insider data theft      2  4      8  Medium
+Power failure           2  2      4  Low

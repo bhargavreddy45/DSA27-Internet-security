@@ -1,0 +1,4 @@
+﻿app.ini       OK
+backdoor.sh   NEW
+hosts.txt     MISSING
+sshd.conf     MODIFIED
